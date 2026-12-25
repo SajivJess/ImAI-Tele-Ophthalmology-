@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+imai_data/
+outputs/
+*.h5
+*.keras
+.ipynb_checkpoints/
+.vscode/
+.idea/
